@@ -16,6 +16,16 @@ gsap.registerPlugin(ScrollTrigger)
 const projects = [
   {
     id: '01',
+    title: 'VeloToulouse',
+    description: 'VeloToulouse is a Flutter-based bike-sharing application inspired by the VélôToulouse service, designed to help users find bike stations, rent bicycles, track rides, and manage subscriptions. Built using MVVM architecture with Provider, it integrates a Node.js REST API and MongoDB for backend services, with Hive for offline functionality. Developed as a university team project.',
+    tags: ['Flutter', 'Dart', 'Node.js', 'MongoDB', 'Hive'],
+    platform: '',
+    github: 'https://github.com/Ming-99s/VeloToulose.git',
+    media: '/project/VeloToulose.webm',
+    type: 'video',
+  },
+  {
+    id: '02',
     title: 'Steady',
     description: 'A habit tracking mobile app built with Flutter. Steady helps you build consistency by tracking your hobbies and daily tasks — complete your schedule every day to keep your streak alive.',
     tags: ['Flutter', 'Dart'],
@@ -25,7 +35,16 @@ const projects = [
     type: 'video',
   },
   {
-    id: '02',
+    id: '03',
+    title: 'Cinemate',
+    description: 'Cinemate is a mobile application that combines movie streaming, live and private rooms, digital wallet, payments, and e-commerce features. Developed using Flutter and BLoC architecture, it integrates REST APIs, Firebase, and third-party services to deliver a seamless user experience. I contributed to developing application features, reusable components, API integration, and overall functionality as a Flutter Developer at Bongkert Solutions.',
+    tags: ['Flutter', 'Dart', 'BLoC', 'Firebase', 'REST API'],
+    platform: '',
+    media: '/project/cinemate.webp',
+    type: 'image',
+  },
+  {
+    id: '04',
     title: 'PaPaN Porsche',
     description: "This project is part of an end-of-course assignment, designed to demonstrate skills in web development and UI/UX design. The website's aesthetic and structure are inspired by Porsche's design philosophy, focusing on minimalism, precision, and high performance.",
     tags: ['HTML', 'CSS', 'JavaScript'],
@@ -35,7 +54,7 @@ const projects = [
     type: 'image',
   },
   {
-    id: '03',
+    id: '05',
     title: 'Door of the truth',
     description: 'Door of Truth is an action puzzle platformer developed using Unity. The game challenges players to answer multiple-choice questions under time pressure by selecting the correct door while navigating a collapsing environment.',
     tags: ['C#', 'Unity', 'Photoshop'],
@@ -45,23 +64,13 @@ const projects = [
     type: 'image',
   },
   {
-    id: '04',
+    id: '06',
     title: 'Small Weather App',
     description: 'A clean, responsive weather app built with vanilla HTML, CSS, and JavaScript using the OpenWeatherMap API. Search any city to get current weather forecast.',
     tags: ['HTML', 'CSS', 'JavaScript', 'API'],
     live: 'https://weather-app-small.vercel.app/',
     github: 'https://github.com/Ming-99s/weather_app_small.git',
     media: '/project/weatherApp.webp',
-    type: 'image',
-  },
-  {
-    id: '05',
-    title: 'Grid learning',
-    description: 'Just Practice grid',
-    tags: ['HTML', 'CSS'],
-    live: 'https://grid-project-mu.vercel.app/',
-    github: 'https://github.com/Ming-99s/grid.git',
-    media: '/project/grid.webp',
     type: 'image',
   },
 ]
@@ -88,30 +97,54 @@ const posterGroups = [
   },
   {
     company: 'BookMeBus',
-    year: '2025 - Present',
+    year: '2025 - 2026 · Phase 1',
     direction: 'rtl',
     duration: 25,
     posters: [
-      { src: '/poster/BMB/BSDiscount.webp', title: 'BS Discount' },
-      { src: '/poster/BMB/busSRPP.webp', title: 'Bus SRPP' },
-      { src: '/poster/BMB/chinese-new-year.webp', title: 'Chinese New Year' },
-      { src: '/poster/BMB/CYNDay2.webp', title: 'CYN Day 2' },
-      { src: '/poster/BMB/EquinoxAngkor.webp', title: 'Equinox Angkor' },
-      { src: '/poster/BMB/EvgoPosterSmallSizie.webp', title: 'Evgo Poster' },
-      { src: '/poster/BMB/Ferry-Discount.webp', title: 'Ferry Discount' },
-      { src: '/poster/BMB/fishEvent.webp', title: 'Fish Event' },
-      { src: '/poster/BMB/goldPost.webp', title: 'Gold Post' },
-      { src: '/poster/BMB/IBUS-Discount.webp', title: 'IBUS Discount' },
-      { src: '/poster/BMB/IbusPoster.webp', title: 'Ibus Poster' },
-      { src: '/poster/BMB/IBusVan.webp', title: 'IBus Van' },
-      { src: '/poster/BMB/KimSengExpressDiscount.webp', title: 'Kim Seng Discount' },
-      { src: '/poster/BMB/kimSengGas.webp', title: 'Kim Seng Gas' },
-      { src: '/poster/BMB/KohrongDiscount.webp', title: 'Kohrong Discount' },
-      { src: '/poster/BMB/LoungeDiscount.webp', title: 'Lounge Discount' },
-      { src: '/poster/BMB/Mey-Hong-Transport.webp', title: 'Mey Hong Transport' },
-      { src: '/poster/BMB/MultiDiscountBMB.webp', title: 'Multi Discount' },
-      { src: '/poster/BMB/newYear.webp', title: 'New Year' },
-      { src: '/poster/BMB/propmoCode.webp', title: 'Promo Code' },
+      { src: '/poster/BMB/2025-2026-PHASE1/BSDiscount.webp', title: 'BS Discount' },
+      { src: '/poster/BMB/2025-2026-PHASE1/busSRPP.webp', title: 'Bus SRPP' },
+      { src: '/poster/BMB/2025-2026-PHASE1/chinese-new-year.webp', title: 'Chinese New Year' },
+      { src: '/poster/BMB/2025-2026-PHASE1/CYNDay2.webp', title: 'CYN Day 2' },
+      { src: '/poster/BMB/2025-2026-PHASE1/EquinoxAngkor.webp', title: 'Equinox Angkor' },
+      { src: '/poster/BMB/2025-2026-PHASE1/EvgoPosterSmallSizie.webp', title: 'Evgo Poster' },
+      { src: '/poster/BMB/2025-2026-PHASE1/Ferry-Discount.webp', title: 'Ferry Discount' },
+      { src: '/poster/BMB/2025-2026-PHASE1/fishEvent.webp', title: 'Fish Event' },
+      { src: '/poster/BMB/2025-2026-PHASE1/goldPost.webp', title: 'Gold Post' },
+      { src: '/poster/BMB/2025-2026-PHASE1/IBUS-Discount.webp', title: 'IBUS Discount' },
+      { src: '/poster/BMB/2025-2026-PHASE1/IbusPoster.webp', title: 'Ibus Poster' },
+      { src: '/poster/BMB/2025-2026-PHASE1/IBusVan.webp', title: 'IBus Van' },
+      { src: '/poster/BMB/2025-2026-PHASE1/KimSengExpressDiscount.webp', title: 'Kim Seng Discount' },
+      { src: '/poster/BMB/2025-2026-PHASE1/kimSengGas.webp', title: 'Kim Seng Gas' },
+      { src: '/poster/BMB/2025-2026-PHASE1/KohrongDiscount.webp', title: 'Kohrong Discount' },
+      { src: '/poster/BMB/2025-2026-PHASE1/LoungeDiscount.webp', title: 'Lounge Discount' },
+      { src: '/poster/BMB/2025-2026-PHASE1/Mey-Hong-Transport.webp', title: 'Mey Hong Transport' },
+      { src: '/poster/BMB/2025-2026-PHASE1/MultiDiscountBMB.webp', title: 'Multi Discount' },
+      { src: '/poster/BMB/2025-2026-PHASE1/newYear.webp', title: 'New Year' },
+      { src: '/poster/BMB/2025-2026-PHASE1/propmoCode.webp', title: 'Promo Code' },
+    ],
+  },
+  {
+    company: 'BookMeBus',
+    year: '2025 - 2026 · Phase 2',
+    direction: 'ltr',
+    duration: 22,
+    posters: [
+      { src: '/poster/BMB/2025-2026-PHASE2/11yearBMBxABA.webp', title: '11Y BMB x ABA' },
+      { src: '/poster/BMB/2025-2026-PHASE2/9nov.webp', title: '9 Nov' },
+      { src: '/poster/BMB/2025-2026-PHASE2/ABAxBMB-4.webp', title: 'ABA x BMB' },
+      { src: '/poster/BMB/2025-2026-PHASE2/EvGo-FlashSale.webp', title: 'EvGo Flash Sale' },
+      { src: '/poster/BMB/2025-2026-PHASE2/King\'sDay.webp', title: "King's Day" },
+      { src: '/poster/BMB/2025-2026-PHASE2/aba.webp', title: 'ABA' },
+      { src: '/poster/BMB/2025-2026-PHASE2/angkorwat_unisco.webp', title: 'Angkor Wat Unisco' },
+      { src: '/poster/BMB/2025-2026-PHASE2/bookmebus-advertisment.webp', title: 'BookMeBus Advertisment' },
+      { src: '/poster/BMB/2025-2026-PHASE2/dicount-draft.webp', title: 'Discount Draft' },
+      { src: '/poster/BMB/2025-2026-PHASE2/omtuk.webp', title: 'Omtuk' },
+      { src: '/poster/BMB/2025-2026-PHASE2/oumtuk_Dis.webp', title: 'Omtuk Discount' },
+      { src: '/poster/BMB/2025-2026-PHASE2/phcum-BenxBMB.webp', title: 'Phcum Ben x BMB' },
+      { src: '/poster/BMB/2025-2026-PHASE2/saigon-BMB.webp', title: 'Saigon BMB' },
+      { src: '/poster/BMB/2025-2026-PHASE2/saly-discount-4Des.webp', title: 'Saly Discount' },
+      { src: '/poster/BMB/2025-2026-PHASE2/world-cup_poster.webp', title: 'World Cup' },
+      { src: '/poster/BMB/2025-2026-PHASE2/ប្រាសាទសំបូរព្រៃគុក9th.webp', title: 'Sambor Prei Kuk' },
     ],
   },
 ]
@@ -259,8 +292,8 @@ const PosterMarquee = () => {
       )}
 
       {posterGroups.map((group) => (
-        <div key={group.company} className="pb-20 ">
-          <div className="mb-4 lg:px-0 px-5">
+        <div key={`${group.company}-${group.year}`} className="pb-20 ">
+          <div className="poster-group-label mb-4 lg:px-0 px-5">
             <span className="uppercase text-foreground text-xl mr-2">{group.company}</span>
             <span className="text-muted text-sm">{group.year}</span>
           </div>
@@ -439,7 +472,7 @@ const ProjectsSection = () => {
                         <div className='flex items-center gap-2 justify-center'>
 
                           <a href={project.live} target="_blank" rel="noopener noreferrer"
-                            className=" text-xs uppercase ext-foreground hover:text-foreground transition-colors duration-200 font-light">
+                            className="text-xs uppercase text-foreground hover:text-foreground transition-colors duration-200 font-light py-2.5 -mx-1 px-1 inline-block">
                             Live 
                           </a>
                           <BsBoxArrowUpRight size={10} />
@@ -449,15 +482,17 @@ const ProjectsSection = () => {
                           {project.platform}
                         </span>
                       ) : null}
-                      <div className='flex items-center justify-center gap-2'>
+                      {project.github && (
+                        <div className='flex items-center justify-center gap-2'>
 
 
-                      <a href={project.github} target="_blank" rel="noopener noreferrer"
-                        className="text-xs uppercase text-muted hover:text-foreground transition-colors duration-200  font-light">
-                        GitHub 
-                        </a>
-                        <BsBoxArrowUpRight size={10} />
-                      </div>
+                        <a href={project.github} target="_blank" rel="noopener noreferrer"
+                          className="text-xs uppercase text-muted hover:text-foreground transition-colors duration-200 font-light py-2.5 -mx-1 px-1 inline-block">
+                          GitHub 
+                          </a>
+                          <BsBoxArrowUpRight size={10} />
+                        </div>
+                      )}
                     </div>
                   </div>
                 ))}
@@ -500,19 +535,21 @@ const ProjectsSection = () => {
                       <div className='flex justify-center items-center gap-2'>
 
                         <a href={project.live} target="_blank" rel="noopener noreferrer"
-                          className="text-xs uppercase tracking-widest text-foreground hover:text-foreground transition-colors font-light">Live </a>
+                          className="text-xs uppercase tracking-widest text-foreground hover:text-foreground transition-colors font-light py-2.5 -mx-1 px-1 inline-block">Live </a>
                         
                         <BsBoxArrowUpRight size={10} />
                       </div>
                     ) : project.platform ? (
                       <span className="text-xs px-3 py-1 border border-border text-muted font-light uppercase">{project.platform}</span>
                     ) : null}
-                    <div className='flex items-center justify-center gap-2'>
+                    {project.github && (
+                      <div className='flex items-center justify-center gap-2'>
 
-                    <a href={project.github} target="_blank" rel="noopener noreferrer"
-                        className="text-xs uppercase tracking-widest text-muted hover:text-foreground transition-colors font-light">GitHub </a>
-                      <BsBoxArrowUpRight size={10} />
-                    </div>
+                      <a href={project.github} target="_blank" rel="noopener noreferrer"
+                          className="text-xs uppercase tracking-widest text-muted hover:text-foreground transition-colors font-light py-2.5 -mx-1 px-1 inline-block">GitHub </a>
+                        <BsBoxArrowUpRight size={10} />
+                      </div>
+                    )}
                   </div>
                 </div>
 
@@ -548,7 +585,7 @@ const ProjectsSection = () => {
       </div>
         <div className='flex justify-end items-center pr-10'>
 
-          <Link to='/GetInTouch' className='bottom flex text-foreground pb-10  hover:text-gray-400 transition duration-300'>
+          <Link to='/GetInTouch' className='bottom flex text-foreground pb-10  hover:text-muted transition duration-300'>
             <h1 className='text-2xl'>Contact</h1>
             <IoMdArrowForward size={32} className='font-thin' />
           </Link>

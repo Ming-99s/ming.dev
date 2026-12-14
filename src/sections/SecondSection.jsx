@@ -4,7 +4,7 @@ import {
     SiTailwindcss,
     SiDart,
     SiMysql,
-
+    SiMacos,
 } from "react-icons/si"
 import {  TbApi, } from "react-icons/tb"
 import { DiPhotoshop, DiIllustrator, DiHtml53dEffects } from "react-icons/di";
@@ -40,7 +40,8 @@ const skills = {
         { name: 'Photoshop', icon: DiPhotoshop },       // generic adobe
         { name: 'Illustrator', icon: DiIllustrator },
         { name: 'After Effects', icon: DiHtml53dEffects },
-        { name: "Windows", icon: FaWindows }
+        { name: "Windows", icon: FaWindows },
+        { name: "macOS", icon: SiMacos }
     ]
 }
 
@@ -88,13 +89,13 @@ const SecondSection = () => {
                     Skills
                 </h2>
 
-                <hr className="head border-t border-gray-400 mb-8" />
+                <hr className="head border-t border-border mb-8" />
 
                 <div className="grid grid-cols-1  md:grid-cols-2 lg:grid-cols-4 gap-10 px-5">
 
                     {Object.entries(skills).map(([category, list]) => (
                         <div key={category}>
-                            <h3 className="head text-2xl text-gray-400 uppercase mb-4">
+                            <h3 className="head text-2xl text-muted uppercase mb-4">
                                 {category}
                             </h3>
 
@@ -105,7 +106,7 @@ const SecondSection = () => {
                                     return (
                                         <div
                                             key={skill.name}
-                                            className="skill flex items-center gap-2 px-8 py-2 border border-foreground rounded-full text-gray-400  "
+                                            className="skill flex items-center gap-2 px-8 py-2 border border-border rounded-full text-muted"
                                         >
                                             <Icon size={28} />
                                             <span className="text-xs text-foreground">{skill.name}</span>

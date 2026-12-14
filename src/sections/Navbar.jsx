@@ -82,10 +82,10 @@ function Navbar() {
                                 key={to}
                                 to={to}
                                 
-                                className="hidden md:block lg:block relative group duration-200 lg:mt-10 md:mt-0"
+                                className="hidden md:block lg:block relative group duration-200 lg:mt-10 md:mt-0 py-2"
                             >
                                 {label}
-                                <span className="absolute -bottom-1 left-0 w-0 bg-foreground h-[2px] transition-all duration-300 group-hover:w-full"></span>
+                                <span className="absolute bottom-1 left-0 w-0 bg-foreground h-[2px] transition-all duration-300 group-hover:w-full"></span>
                             </Link>
                         ))}
                         {/* Theme toggle */}
@@ -103,7 +103,7 @@ function Navbar() {
                     <div className=" md:hidden ">
                         <button
                             onClick={() => setMenuOpen(o => !o)}
-                            className="text-foreground"
+                            className="text-foreground -m-2 p-2"
                             aria-label="Toggle menu"
                         >
                             {menuOpen ? <X size={24} /> : <Menu size={24} />}

@@ -1,6 +1,6 @@
 import React, { useRef } from 'react'
 import Navbar from './Navbar.jsx'
-import Image from '../assets/Myimage2.png'
+import Image from '../assets/Myimage2.webp'
 import SecondSection from './SecondSection.jsx'
 import ForthSection from './Education&Experience.jsx';
 import {useGSAP} from '@gsap/react'
@@ -106,7 +106,7 @@ function Hero() {
 
                 <section
 
-                    className="lg:min-h-screen md:w-full flex pt-28 font-sans justify-center"
+                    className="relative lg:min-h-screen md:w-full flex pt-28 font-sans justify-center"
                     data-purpose="hero-section"
                     id="hero"
                 >
@@ -114,11 +114,11 @@ function Hero() {
 
 
                     <div className="container">
-                        <div className="flex flex-col-reverse md:flex lg:flex">
-                            <div className="max-w-3xl flex-col items-center">
+                        <div className="flex flex-col-reverse lg:flex-row lg:items-start lg:gap-10">
+                            <div className="max-w-3xl flex-col items-center w-full lg:max-w-[58%] 2xl:max-w-3xl">
                                 <div className='flex flex-col justify-center items-center lg:items-start'>
                                     
-                                    <h1 className="title text-3xl md:text-7xl font-extralight uppercase mb-1 tracking-tight text-foreground">
+                                    <h1 className="title text-3xl md:text-7xl lg:text-5xl xl:text-6xl 2xl:text-7xl font-extralight uppercase mb-1 tracking-tight text-foreground">
                                         Pheng Lyming
                                     </h1>
                                     <h3 className=" text-xl md:text-2xl ml-2 font text-muted mb-2">
@@ -145,8 +145,8 @@ function Hero() {
                                                 <h2 className="text-xl lg:text-2xl font-light mb-2 text-center w-full lg:text-start uppercase">
                                                     About Me
                                                 </h2>
-                                                <hr className='mb-8 border-t-1 border-gray-400'></hr>
-                                                <div className="text-gray-400 space-y-4 text-sm ">
+                                                <hr className='mb-8 border-t border-border'></hr>
+                                                <div className="text-muted space-y-4 text-sm ">
                                                     <p>
                                                         Hello! I'm Lyming, a dedicated Computer Science student at the Cambodia Academy of Digital Technology (CADT). My journey in tech is fueled by a profound interest in how users interact with digital platforms.
                                                     </p>
@@ -176,9 +176,10 @@ function Hero() {
 
                             </div>
                             
-                            <div ref={imageRef} className='relative right-8 lg:max-w-2xl lg:absolute lg:right-0 lg:bottom-0'>
-                                <img  src={Image} alt="pheng lyming" />
-
+                            <div className='relative overflow-hidden lg:absolute lg:right-0 lg:bottom-0 lg:w-[46%] 2xl:w-[50%] 2xl:max-w-4xl'>
+                                <div ref={imageRef}>
+                                    <img src={Image} alt="pheng lyming" className="w-full h-auto" />
+                                </div>
                             </div>
                         </div>
 
@@ -197,12 +198,12 @@ function Hero() {
 
                     <div className=' flex flex-col items-end justify-center  pr-10 gap-4'>
 
-                        <Link to='/projects' className='bottom flex text-foreground pb-5  hover:text-gray-400 transition duration-300'>
+                        <Link to='/projects' className='bottom flex text-foreground pb-5  hover:text-muted transition duration-300'>
                             <h1 className='text-2xl'>My Project</h1>
                             <IoMdArrowForward size={32} className='font-thin'/>  
                         </Link>
 
-                        <Link to='/GetInTouch' className='bottom flex text-foreground pb-10  hover:text-gray-400 transition duration-300'>
+                        <Link to='/GetInTouch' className='bottom flex text-foreground pb-10  hover:text-muted transition duration-300'>
                             <h1 className='text-2xl'>Contact</h1>
                             <IoMdArrowForward size={32} className='font-thin' />
                         </Link>

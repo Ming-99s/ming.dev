@@ -48,7 +48,7 @@ const InfoRow = ({ label, value, href }) => (
                 href={href}
                 target={href.startsWith('http') ? '_blank' : undefined}
                 rel="noopener noreferrer"
-                className="text-xl font-light text-foreground hover:text-foreground transition-colors duration-200 inline-flex items-center gap-3"
+                className="text-xl font-light text-foreground hover:text-foreground transition-colors duration-200 inline-flex items-center gap-3 py-1"
             >
                 {value}
                 {href.startsWith('http') && <span className="text-muted text-sm"><BsBoxArrowUpRight size={12}/></span>}
@@ -66,18 +66,18 @@ const ConnectItem = ({ href, icon, label, username }) => {
             href={href}
             target="_blank"
             rel="noopener noreferrer"
-            className="px-10 connect-item group flex items-center justify-between py-6 border-b border-border sm:flex-1 hover:px-4 transition-all duration-300"
+            className="px-8 xl:px-4 connect-item group flex items-center justify-between gap-4 py-6 border-b xl:border-b-0 border-border min-w-0 xl:flex-1 hover:px-4 transition-all duration-300"
         >
-            <div className="flex items-center gap-5">
-                <Icon size={32} />
-                <div className="flex flex-col gap-1">
+            <div className="flex items-center gap-5 min-w-0">
+                <Icon size={32} className="shrink-0" />
+                <div className="flex flex-col gap-1 min-w-0">
                     <span className="text-xs uppercase tracking-widest text-muted font-light">{label}</span>
-                    <span className="text-lg font-light text-foreground group-hover:text-foreground transition-colors duration-200">
+                    <span className="text-lg font-light text-foreground group-hover:text-foreground transition-colors duration-200 truncate">
                         {username}
                     </span>
                 </div>
             </div>
-            <span className="text-muted group-hover:text-foreground transition-colors duration-200 text-lg"><BsBoxArrowUpRight size={12} /></span>
+            <span className="text-muted group-hover:text-foreground transition-colors duration-200 text-lg shrink-0"><BsBoxArrowUpRight size={12} /></span>
         </a>
     )
 }
@@ -232,11 +232,11 @@ const GetInTouch = () => {
                         Connect with me
                     </p>
                     <hr className="border-t border-border" />
-                    <div className="flex flex-col sm:flex-row">
+                    <div className="flex flex-col xl:flex-row">
                         {connectLinks.map((link, i) => (
                             <React.Fragment key={link.label}>
                                 <ConnectItem {...link} />
-                                {i < connectLinks.length - 1 && <div className="hidden sm:block w-px bg-border" />}
+                                {i < connectLinks.length - 1 && <div className="hidden xl:block w-px bg-border shrink-0" />}
                             </React.Fragment>
                         ))}
                     </div>

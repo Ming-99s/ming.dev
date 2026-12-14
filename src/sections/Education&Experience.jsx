@@ -2,7 +2,7 @@ import React, { useEffect, useRef } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { useGSAP } from '@gsap/react'
-import { FaGraduationCap, FaBriefcase, FaPaintBrush, FaSchool } from 'react-icons/fa'
+import { FaGraduationCap, FaBriefcase, FaPaintBrush, FaSchool, FaMobileAlt } from 'react-icons/fa'
 import { MdVolunteerActivism } from 'react-icons/md'
 
 gsap.registerPlugin(ScrollTrigger)
@@ -52,6 +52,18 @@ const timelineData = [
         box: {
             highlight: 'BookMeBus | Nov 2025 – Present',
             detail: 'Applied strong visual hierarchy and UI/UX principles. Worked with clients to understand requirements and deliver creative solutions. Improved design thinking that supports frontend development.'
+        }
+    },
+    {
+        type: 'item',
+        title: 'Mobile Developer Intern — Bongkert Solutions',
+        period: 'April 2026 - November 2026',
+        icon: FaMobileAlt,
+        description: 'Developed Cinemate, a movie streaming and e-commerce app.',
+        tags: ['Internship', 'Flutter', 'REST API', 'Firebase'],
+        box: {
+            highlight: 'Bongkert Solutions | April 2026 – November 2026',
+            detail: 'Built Cinemate features with BLoC architecture, integrating REST APIs, Firebase, and third-party services. Collaborated with the development team on reusable components and overall application functionality.'
         }
     },
     {
@@ -232,7 +244,7 @@ const ForthSection = () => {
                     <h2 className="timeline-title text-3xl font-light mb-2 uppercase text-center md:text-start ">
                         Journey
                     </h2>
-                    <hr className="border-t border-gray-400 mb-12" />
+                    <hr className="border-t border-border mb-12" />
 
                 </div>
 
